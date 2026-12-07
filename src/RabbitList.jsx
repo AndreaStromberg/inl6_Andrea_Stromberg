@@ -1,0 +1,39 @@
+import { useEffect, useState } from "react"
+import Rabbit from "./Rabbit"
+
+const apiKey = import.meta.env.VITE_API_KEY
+
+function RabbitList() {
+  const [rabbits, setRabbits] = useState([])
+
+  useEffect(() => {
+    console.log("hej hopp")
+
+    async function fetchKaniner() {
+      const url = `https://acke-rabbit-api.netlify.app/api/rabbits?access_key=${apiKey}`
+
+      const response = await fetch(url)
+      console.log(response)
+      const jsonData = await response.json()
+      console.log(jsonData)
+
+      setRabbits(jsonData.data)
+    }
+
+    fetchKaniner()
+  }, [])
+
+  return (
+    <>
+      <h2>Kaniner som söker hem</h2>
+
+      <div>
+        {rabbits.map((rabbit) => (
+          <Rabbit key={rabbit.id} rabbit={rabbit} />
+        ))}
+      </div>
+    </>
+  )
+}
+
+export default RabbitList
