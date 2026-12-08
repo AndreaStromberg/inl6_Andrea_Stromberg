@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react"
 import Home from "./Home"
 
-const apiKey = import.meta.env.VITE_API_HOMES_KEY
+const apiKey = import.meta.env.VITE_HOMES_API_KEY
 
 function HomeList() {
   const [homes, setHomes] = useState([])
@@ -10,7 +10,7 @@ function HomeList() {
     console.log("Hem hem hej hopp")
 
     async function fetchHomes() {
-      const url = `https://acke-homes-api.netlify.app/api/homes?access_key=hm_ae78de02e38801a24a91bbca96f158bb22f2a6b97412caa3`
+      const url = `https://acke-homes-api.netlify.app/api/homes?access_key=${apiKey}`
 
       const response = await fetch(url)
       console.log(response)

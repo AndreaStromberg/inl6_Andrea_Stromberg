@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react"
 import Rabbit from "./Rabbit"
 
-const apiKey = import.meta.env.VITE_API_KEY
+const apiKey = import.meta.env.VITE_RABBITS_API_KEY
 
 function RabbitList() {
   const [rabbits, setRabbits] = useState([])

@@ -11,8 +11,8 @@
   --shadow:
     rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
 
-  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
-  --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --sans: system-ui, "Segoe UI", Roboto, sans-serif;
+  --heading: system-ui, "Segoe UI", Roboto, sans-serif;
   --mono: ui-monospace, Consolas, monospace;
 
   font: 18px/145% var(--sans);
@@ -108,4 +108,31 @@ code {
   line-height: 135%;
   padding: 4px 8px;
   background: var(--code-bg);
+}
+
+.site-title {
+  margin-top: 100px;
+}
+.sub-heading {
+  font-size: 28px;
+  margin-bottom: 80px;
+}
+
+.userType__question {
+  color: var(#f3f4f6);
+  font-size: 40px;
+}
+
+.userType__buttons {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+
+  margin-top: 24px;
+  margin-bottom: 80px;
+}
+
+.userType__button {
+  font-size: 28px;
+  padding: 8px 16px;
 }
