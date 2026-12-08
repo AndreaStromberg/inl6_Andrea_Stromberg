@@ -10,11 +10,11 @@ function App() {
   return (
     <>
       <h1>Välkommen till kaninsidan!</h1>
-      <span>Här matchas kaniner och hem</span>
+      <span className="sub-heading">Här matchas kaniner och hem</span>
 
       {/* Ruta för att välja vad man är för typ av användare */}
       <div className="userType">
-        <span>Vem är du?</span>
+        <span className="user-type__question">Vem är du?</span>
 
         <div className="userType__buttons">
           <button
