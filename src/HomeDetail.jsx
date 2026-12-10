@@ -51,6 +51,18 @@ const HomeDetail = () => {
           <h3>Storlek på gräsmatta</h3>
           <span>{home.lawn == "none" ? "Ingen gräsmatta" : home.lawn}</span>
         </div>
+        <div className="home__info-item">
+          <h3>Antal kaniner i hemmet</h3>
+          <span>{home.rabbits.length}</span>
+        </div>
+        <div className="home__info-item">
+          <h3>Antal andra djur i hemmet</h3>
+          <span>{home.pets.length}</span>
+        </div>
+        <div className="home__info-item">
+          <h3>Antal människor i hemmet</h3>
+          <span>{home.memberCount}</span>
+        </div>
       </div>
     </>
   )
