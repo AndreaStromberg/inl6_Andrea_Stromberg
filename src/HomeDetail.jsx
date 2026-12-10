@@ -53,11 +53,11 @@ const HomeDetail = () => {
         </div>
         <div className="home__info-item">
           <h3>Antal kaniner i hemmet</h3>
-          <span>{home.rabbits.length}</span>
+          <span>{home.rabbitCount}</span>
         </div>
         <div className="home__info-item">
           <h3>Antal andra djur i hemmet</h3>
-          <span>{home.pets.length}</span>
+          <span>{home.petCount}</span>
         </div>
         <div className="home__info-item">
           <h3>Antal människor i hemmet</h3>
