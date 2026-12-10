@@ -136,3 +136,31 @@ code {
   font-size: 28px;
   padding: 8px 16px;
 }
+
+/* RABBIT-DETAILS */
+.rabbit__name {
+  font-size: 48px;
+}
+
+.rabbit__info {
+  max-width: 500px;
+  margin-inline: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.rabbit__info-item {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+
+  padding: 28px;
+  h3 {
+    font-size: 32px;
+    line-height: 100%;
+  }
+
+  span {
+    font-size: 24px;
+  }
+}

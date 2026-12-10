@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react"
 import Rabbit from "./Rabbit"
+import { Link, Outlet } from "react-router-dom"
 
 const apiKey = import.meta.env.VITE_RABBITS_API_KEY
 
@@ -25,6 +26,8 @@ function RabbitList() {
 
   return (
     <>
+      <Link to={"/"}>Tillbaka till startsidan</Link>
+
       <h2>Kaniner som söker hem</h2>
 
       <div>

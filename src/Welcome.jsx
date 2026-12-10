@@ -1,11 +1,16 @@
 import { Fragment } from "react"
 import { Link } from "react-router-dom"
+import welcomeimage from "./assets/start-image.jpg"
 
 const Welcome = () => {
   return (
     <Fragment>
       <h1 className="site-title">Välkommen till kaninsidan!</h1>
       <span className="sub-heading">Här matchas kaniner och hem</span>
+
+      <figure className="start-image">
+        <img src={welcomeimage} alt="" />
+      </figure>
 
       {/* Ruta för att välja vad man är för typ av användare */}
       <div className="userType">
