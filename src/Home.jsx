@@ -1,11 +1,13 @@
+import { Link } from "react-router-dom"
+
 const Home = ({ home }) => {
   return (
-    <div>
+    <Link to={`/homes/${home.id}`}>
       <figure>
         <img src={home.image} alt="" />
       </figure>
       <span> {`${home.familyName}, ${home.address.city}`}</span>
-    </div>
+    </Link>
   )
 }
 
