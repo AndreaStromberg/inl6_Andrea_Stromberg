@@ -15,10 +15,7 @@ const HomeDetail = () => {
   useEffect(() => {
     // Funktion som hämtar data för ett specifikt hem
     async function fetchHemTillKanin() {
-      const url =
-        `https://acke-homes-api.netlify.app/api/homes/${homeId}?access_key=${apiKey}`.log(
-          url,
-        )
+      const url = `https://acke-homes-api.netlify.app/api/homes/${homeId}?access_key=${apiKey}`
 
       const response = await fetch(url)
       const jsonData = await response.json()
@@ -39,7 +36,7 @@ const HomeDetail = () => {
         <Link to={"/homes"}>Tillbaka till alla hem</Link>
       </div>
 
-      <h2>{home.familyName}</h2>
+      <h2 className="home__name">{home.familyName}</h2>
 
       <figure>{<img src={home.image} alt="" />}</figure>
 
@@ -49,20 +46,20 @@ const HomeDetail = () => {
           <span>{home.address.city}</span>
         </div>
         <div className="home__info-item">
-          <h3>Storlek på gräsmatta</h3>
+          <h3>Gräsmatta</h3>
           <span>{home.lawn == "none" ? "Ingen gräsmatta" : home.lawn}</span>
         </div>
         <div className="home__info-item">
-          <h3>Antal kaniner i hemmet</h3>
-          <span>{home.rabbitCount}</span>
+          <h3>Kaniner</h3>
+          <span>{home.rabbitCount} st</span>
         </div>
         <div className="home__info-item">
-          <h3>Antal andra djur i hemmet</h3>
-          <span>{home.petCount}</span>
+          <h3>Andra djur</h3>
+          <span>{home.petCount} st</span>
         </div>
         <div className="home__info-item">
-          <h3>Antal människor i hemmet</h3>
-          <span>{home.memberCount}</span>
+          <h3>Människor</h3>
+          <span>{home.memberCount} st</span>
         </div>
       </div>
     </>
