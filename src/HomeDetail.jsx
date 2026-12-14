@@ -5,35 +5,34 @@ const apiKey = import.meta.env.VITE_HOMES_API_KEY
 
 const HomeDetail = () => {
   // Usestate som håller reda på aktuellt hem, Defaultvärde är ett tomt objekt
-  const [home, setHome] = useState({})
+  const [home, setHome] = useState(null)
 
   // params för att kunna veta vilket id hemmet har
   const params = useParams()
 
-  console.log("--> params", params)
-
   const homeId = params.id
 
   useEffect(() => {
-    console.log("Homessidan är här")
-
     // Funktion som hämtar data för ett specifikt hem
     async function fetchHemTillKanin() {
-      const url = `https://acke-homes-api.netlify.app/api/homes/${homeId}?access_key=${apiKey}`
-
-      console.log(url)
+      const url =
+        `https://acke-homes-api.netlify.app/api/homes/${homeId}?access_key=${apiKey}`.log(
+          url,
+        )
 
       const response = await fetch(url)
-      console.log(response)
       const jsonData = await response.json()
-      console.log(jsonData)
 
       setHome(jsonData)
     }
 
     fetchHemTillKanin()
-  }, [])
+  }, [homeId])
 
+  // Om det inte finns ett hem visas Laddar...
+  if (!home) {
+    return <p>Laddar...</p>
+  }
   return (
     <>
       <div className="link__container">

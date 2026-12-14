@@ -4,33 +4,30 @@ import { Link, useParams } from "react-router-dom"
 const apiKey = import.meta.env.VITE_RABBITS_API_KEY
 
 const RabbitDetail = () => {
-  // Usestate som håller reda på aktuell kanin. Defaultvärdet är ett tomt objekt, {}
-  const [rabbit, setRabbit] = useState({})
+  // Usestate som håller reda på aktuell kanin. Defaultvärdet är null
+  const [rabbit, setRabbit] = useState(null)
 
   const params = useParams()
-
-  console.log("--> params", params)
 
   const rabbitId = params.id
 
   useEffect(() => {
-    console.log("RabbitDetailsidan är här")
-
     // Funktion som hämtar data för en specifik kanin
     async function fetchLilleSkutt() {
       const url = `https://acke-rabbit-api.netlify.app/api/rabbits/${rabbitId}?access_key=${apiKey}`
-      console.log(url)
 
       const response = await fetch(url)
-      console.log(response)
       const jsonData = await response.json()
-      console.log(jsonData)
 
       setRabbit(jsonData)
     }
 
     fetchLilleSkutt()
-  }, [])
+  }, [rabbitId])
+
+  if (!rabbit) {
+    return <p>Laddar...</p>
+  }
   return (
     <>
       <div className="link__container">

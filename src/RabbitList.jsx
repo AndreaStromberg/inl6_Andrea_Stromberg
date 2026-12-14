@@ -8,15 +8,11 @@ function RabbitList() {
   const [rabbits, setRabbits] = useState([])
 
   useEffect(() => {
-    console.log("hej hopp")
-
     async function fetchKaniner() {
       const url = `https://acke-rabbit-api.netlify.app/api/rabbits?access_key=${apiKey}`
 
       const response = await fetch(url)
-      console.log(response)
       const jsonData = await response.json()
-      console.log(jsonData)
 
       setRabbits(jsonData.data)
     }

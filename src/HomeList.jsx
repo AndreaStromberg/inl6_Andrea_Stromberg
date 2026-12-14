@@ -8,16 +8,11 @@ function HomeList() {
   const [homes, setHomes] = useState([])
 
   useEffect(() => {
-    console.log("Hem hem hej hopp")
-
     async function fetchHomes() {
       const url = `https://acke-homes-api.netlify.app/api/homes?access_key=${apiKey}`
 
       const response = await fetch(url)
-      console.log(response)
       const jsonData = await response.json()
-
-      console.log(jsonData)
 
       setHomes(jsonData.data)
     }
