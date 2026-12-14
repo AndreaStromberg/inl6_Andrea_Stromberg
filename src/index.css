@@ -128,7 +128,7 @@ code {
 }
 
 .userType__question {
-  color: var(#f3f4f6);
+  color: var(--heading);
   font-size: 28px;
 }
 
