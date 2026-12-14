@@ -1,3 +1,7 @@
+"use strict"
+
+// Andrea Strömberg, aq0080
+
 import { useEffect, useState } from "react"
 
 import "./App.css"
@@ -11,7 +15,7 @@ import Welcome from "./Welcome"
 function App() {
   return (
     <>
-      {/* Routes till de sidor som ska finnas */}
+      {/* Routes till de sidor som finns */}
 
       <Routes>
         <Route path="/" element={<Welcome />} />

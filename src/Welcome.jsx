@@ -2,11 +2,11 @@ import { Fragment } from "react"
 import { Link } from "react-router-dom"
 import welcomeimage from "./assets/start-image.jpg"
 
+// Denna sida är den första som visas
 const Welcome = () => {
   return (
     <Fragment>
       <h1 className="site-title">Matchning för kaniner och hem</h1>
-      {/* <span className="sub-heading">Här matchas kaniner och hem</span> */}
 
       <figure className="start-image">
         <img src={welcomeimage} alt="" />
