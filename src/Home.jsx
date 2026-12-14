@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom"
-
+// Detta är en komponent som visar ett hem. Hämtas ut till homelist
 const Home = ({ home }) => {
   return (
     <Link to={`/homes/${home.id}`}>

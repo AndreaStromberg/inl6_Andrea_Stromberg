@@ -2,6 +2,9 @@ import { useEffect, useState } from "react"
 import Home from "./Home"
 import { Link } from "react-router-dom"
 
+// Detta är en sida med en lista med hem, visas om man klickat i att man är en kanin som söker hem
+
+// hämtar api-nyckel från env
 const apiKey = import.meta.env.VITE_HOMES_API_KEY
 
 function HomeList() {

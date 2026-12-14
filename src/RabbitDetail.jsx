@@ -1,16 +1,21 @@
 import { useEffect, useState } from "react"
 import { Link, useParams } from "react-router-dom"
 
+// Detta är en detaljsida för en kanin. Visas när man har klickat på en kanin i rabbit-list
+
+// hämtar api-nyckel från env
 const apiKey = import.meta.env.VITE_RABBITS_API_KEY
 
 const RabbitDetail = () => {
   // Usestate som håller reda på aktuell kanin. Defaultvärdet är null
   const [rabbit, setRabbit] = useState(null)
 
+  // params används här för att kunna veta vilket id en kanin har
   const params = useParams()
 
   const rabbitId = params.id
 
+  // useeffekt som körs om rabbitId ändras
   useEffect(() => {
     // Funktion som hämtar data för en specifik kanin
     async function fetchLilleSkutt() {
@@ -25,6 +30,7 @@ const RabbitDetail = () => {
     fetchLilleSkutt()
   }, [rabbitId])
 
+  // Om rabbit inte hämtats än visas Laddar...
   if (!rabbit) {
     return <p>Laddar...</p>
   }
@@ -59,16 +65,6 @@ const RabbitDetail = () => {
           <span>{rabbit.weight} kg</span>
         </div>
       </div>
-
-      {/* <h3>Öron</h3>
-      <span>Vänster: {rabbit.ears.left == "down" ? "Neråt" : "Uppåt"}</span> */}
-
-      {/* <div>
-        "id": 1, "name": "Hoppy", "species": "Holland Lop", "age": 2, "color":
-        "brown", "gender": "male", "weight": 1.8, "ears": "left": "down",
-        "right": "down" "image":
-        "https://acke-rabbit-api.netlify.app/api/rabbits/1/image?v=1795028850621"
-      </div> */}
     </>
   )
 }

@@ -1,10 +1,12 @@
 import { useEffect, useState } from "react"
 import { Link, useParams } from "react-router-dom"
 
+// Detta är en detaljsida för ett hem. Visas om man klickat på ett hem i homelist.
+
 const apiKey = import.meta.env.VITE_HOMES_API_KEY
 
 const HomeDetail = () => {
-  // Usestate som håller reda på aktuellt hem, Defaultvärde är ett tomt objekt
+  // Usestate som håller reda på aktuellt hem, Defaultvärde är null
   const [home, setHome] = useState(null)
 
   // params för att kunna veta vilket id hemmet har
@@ -12,6 +14,7 @@ const HomeDetail = () => {
 
   const homeId = params.id
 
+  // useeffekt som körs när homeId är nytt
   useEffect(() => {
     // Funktion som hämtar data för ett specifikt hem
     async function fetchHemTillKanin() {

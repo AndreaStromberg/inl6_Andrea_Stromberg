@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react"
 import { Link } from "react-router-dom"
-
+// Detta är en komponent för en kanin. Hämtas in till kaninlistan
 const Rabbit = ({ rabbit }) => {
   return (
     <>
