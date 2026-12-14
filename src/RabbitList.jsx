@@ -26,11 +26,15 @@ function RabbitList() {
 
   return (
     <>
-      <Link to={"/"}>Tillbaka till startsidan</Link>
+      <div className="link__container">
+        <Link className="linkToStartPage" to={"/"}>
+          Tillbaka till startsidan
+        </Link>
+      </div>
 
       <h2>Kaniner som söker hem</h2>
 
-      <div>
+      <div className="rabbitList__list">
         {rabbits.map((rabbit) => (
           <Rabbit key={rabbit.id} rabbit={rabbit} />
         ))}

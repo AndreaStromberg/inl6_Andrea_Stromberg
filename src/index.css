@@ -110,6 +110,15 @@ code {
   background: var(--code-bg);
 }
 
+/* WELCOME */
+.userType__button {
+  text-decoration: none;
+  background-color: var(--code-bg);
+  &:hover {
+    background-color: var(--accent-bg);
+  }
+}
+
 .site-title {
   margin-top: 100px;
 }
@@ -136,6 +145,30 @@ code {
   font-size: 28px;
   padding: 8px 16px;
 }
+
+/* RABBITLIST, HOMELIST */
+.link__container {
+  margin-bottom: 50px;
+  padding: 48px;
+  display: flex;
+  justify-content: left;
+  max-width: 600px;
+  /* margin-inline: auto; */
+}
+
+.rabbitList__list,
+.homeList__list {
+  display: flex;
+  flex-direction: column;
+  gap: 96px;
+  padding: 0 0 48px 0;
+}
+
+/* RABBIT */
+/* .rabbit__card {
+  padding: 48px 0px;
+  margin-bottom: 100px;
+} */
 
 /* RABBIT-DETAILS */
 .rabbit__name {

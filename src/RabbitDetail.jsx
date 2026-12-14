@@ -33,7 +33,9 @@ const RabbitDetail = () => {
   }, [])
   return (
     <>
-      <Link to={"/rabbits"}>Tillbaka till alla kaniner</Link>
+      <div className="link__container">
+        <Link to={"/rabbits"}>Tillbaka till alla kaniner</Link>
+      </div>
 
       <h2 className="rabbit__name">{rabbit.name}</h2>
 

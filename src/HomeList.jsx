@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react"
 import Home from "./Home"
+import { Link } from "react-router-dom"
 
 const apiKey = import.meta.env.VITE_HOMES_API_KEY
 
@@ -25,9 +26,14 @@ function HomeList() {
   }, [])
   return (
     <>
+      <div className="link__container">
+        <Link className="linkToStartPage" to={"/"}>
+          Tillbaka till startsidan
+        </Link>
+      </div>
       <h2>Hem som söker kanin</h2>
 
-      <div>
+      <div className="homeList__list">
         {homes.map((home) => (
           <Home key={home.id} home={home} />
         ))}

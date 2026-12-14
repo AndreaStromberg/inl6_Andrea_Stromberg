@@ -36,7 +36,9 @@ const HomeDetail = () => {
 
   return (
     <>
-      <Link to={"/homes"}>Tillbaka till alla hem</Link>
+      <div className="link__container">
+        <Link to={"/homes"}>Tillbaka till alla hem</Link>
+      </div>
 
       <h2>{home.familyName}</h2>
 
