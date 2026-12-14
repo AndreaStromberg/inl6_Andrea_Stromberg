@@ -39,7 +39,7 @@ function RabbitList() {
         </Link>
       </div>
 
-      <h2>Kaniner som söker hem</h2>
+      <h2>Tillgängliga kaniner</h2>
 
       <div className="rabbitList__list">
         {rabbits.map((rabbit) => (

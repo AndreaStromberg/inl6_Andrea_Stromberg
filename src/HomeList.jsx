@@ -29,7 +29,7 @@ function HomeList() {
           Tillbaka till startsidan
         </Link>
       </div>
-      <h2>Hem som söker kanin</h2>
+      <h2>Lediga hem</h2>
 
       <div className="homeList__list">
         {homes.map((home) => (
